@@ -1,4 +1,10 @@
 Splicing-based Protein Isoform Comparison Estimator (*Spice*)
+
+**Note — SPICE v2.** This repository now contains the updated SPICE method by Katharina Lenhart (MSc thesis, 2026).
+
+The original implementation by Christian Blümel (2023) is preserved in the branch [`V1`](https://github.com/BIONF/SPICE/tree/V1) for reproducibility only; please do not use it for new analyses (its RMSD calculation contains a known error).
+
+Spice libraries are built with [spice-nf](https://github.com/felixhaidle/spice-nf) (Felix Haidle).
 ---
 *Spice* aims to estimate alternative splicing induced functional changes across genes between two conditions. For details, please refer to my masters thesis in the [DokuWiki](http://core.izn-ffm.intern/wiki/doku.php?id=thesis:master).
 
